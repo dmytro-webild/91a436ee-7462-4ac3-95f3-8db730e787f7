@@ -47,7 +47,7 @@ const Ring = ({ text, href }: { text: string; href: string }) => (
 
 const ServicesNightList = ({
   items = DEFAULT_ITEMS,
-  imageSrc = "https://images.pexels.com/photos/28054874/pexels-photo-28054874.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  imageSrc = "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238483-dq71xrvs.jpg",
   imageAlt = "Villa pool at dusk",
   cta,
   ariaLabel,

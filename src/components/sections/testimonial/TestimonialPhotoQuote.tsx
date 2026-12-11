@@ -44,7 +44,7 @@ const Quote = ({ item, reduce }: { item: Testimonial; reduce: boolean }) => {
 
 const TestimonialPhotoQuote = ({
   items = DEFAULT_ITEMS,
-  imageSrc = "https://images.pexels.com/photos/18222953/pexels-photo-18222953.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  imageSrc = "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238484-enqpiqa2.jpg",
   imageAlt = "White villa with bougainvillea",
   ariaLabel = "Guest words",
 }: TestimonialPhotoQuoteProps) => {

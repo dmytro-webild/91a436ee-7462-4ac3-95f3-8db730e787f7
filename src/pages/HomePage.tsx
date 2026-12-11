@@ -1,7 +1,6 @@
 import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import ServicesNightList from "@/components/sections/features/ServicesNightList";
 import StatementPlusConcept from "@/components/sections/statement/StatementPlusConcept";
-import TeamFramedPortraits from "@/components/sections/team/TeamFramedPortraits";
 import TestimonialPhotoQuote from "@/components/sections/testimonial/TestimonialPhotoQuote";
 import FaqPlusAccordion from "@/components/sections/faq/FaqPlusAccordion";
 import ContactPlumForm from "@/components/sections/contact/ContactPlumForm";
@@ -36,36 +35,36 @@ export default function HomePage() {
             {
               title: "Top Rated Barber",
               description: "Backed by 172 glowing Google reviews with a 4.9 star rating.",
-              imageSrc: "https://img.b2bpic.net/free-photo/male-barber-with-hairdryer-working-with-senior-client_23-2148181898.jpg",
-              imageAlt: "barber cutting a client's hair"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238484-enqpiqa2.jpg",
+              imageAlt: "Downtown Hair Studio barber styling client's hair"
             },
             {
               title: "Modern Studio",
               description: "Spotless interior crafted for a relaxed, comfortable atmosphere.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-hairdresser-shop-instruments_23-2149319806.jpg",
-              imageAlt: "barber tools on counter"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238486-ktzdyex2.jpg",
+              imageAlt: "Downtown Hair Studio modern studio interior and styling stations"
             },
             {
               title: "Easy Tap Payments",
               description: "Debit, credit, and contact-free mobile tap payments accepted.",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-male-self-care-items_23-2150347088.jpg?_wi=2",
-              imageAlt: "razor and grooming products"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238485-t22107ej.jpg",
+              imageAlt: "Downtown Hair Studio counter and reception area"
             },
             {
               title: "Free Parking",
               description: "Hassle-free street parking available right outside our studio.",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-male-self-care-items_23-2150347094.jpg",
-              imageAlt: "men's grooming kit"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238486-7oz065lm.jpg",
+              imageAlt: "Downtown Hair Studio storefront at Mays Hill"
             },
             {
               title: "Open Until 8pm",
               description: "Walk-ins are welcome daily with flexible evening availability.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972143865-7wwqyrmu.jpg",
-              imageAlt: "barber styling client hair"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238483-dq71xrvs.jpg",
+              imageAlt: "Downtown Hair Studio interior"
             }
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/professional-barber-working-with-client-hairdressing-salon-styling-beard-with-trimmer_613910-18295.jpg"
-          imageAlt="Professional barber working with a client in a hairdressing salon. Styling beard with a trimmer."
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238483-dq71xrvs.jpg"
+          imageAlt="Downtown Hair Studio interior with hexagonal lights and barber chairs"
           cta={{
             text: "View Menu",
             href: "#statement"
@@ -78,51 +77,6 @@ export default function HomePage() {
           label="Barbering menu"
           title="Tailored haircuts, smooth fades, hot towels, and precise beard trims for your daily style."
           description="Every visit includes a detailed consultation to refine your shape and length, with walk-ins welcome until 8pm."
-        />
-      </div>
-
-      <div id="team-framed-portraits" data-webild-section="TeamFramedPortraits" data-webild-section-id="TeamFramedPortraits-1" data-section="team-framed-portraits">
-        <TeamFramedPortraits
-          title="Four Barbers on Deck"
-          script="Our Team"
-          items={[
-            {
-              name: "Gurjinder",
-              role: "Founder & Master Barber",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-serious-middle-age-bearded-male-dressed-plaid-flannel-shirt-grey-background_613910-3721.jpg",
-              imageAlt: "Portrait of serious middle age bearded male dressed in plaid flannel shirt over grey background."
-            },
-            {
-              name: "Grace Price",
-              role: "Senior Stylist & Fades",
-              imageSrc: "https://img.b2bpic.net/free-photo/pleased-looking-down-young-beautiful-female-barber-uniform-wearing-glasses-combing-hair-isolated-blue-wall_141793-106074.jpg",
-              imageAlt: "Pleased looking down young beautiful female barber in uniform wearing glasses combing hair isolated on blue wall"
-            },
-            {
-              name: "Callum Hughes",
-              role: "Beard Specialist & Barber",
-              imageSrc: "https://img.b2bpic.net/free-photo/professional-bearded-barber-man-apron-showing-scissors-hairbrush-looking-confused-standing-orange-wall_141793-48506.jpg",
-              imageAlt: "Professional bearded barber man in apron showing scissors and hairbrush looking confused standing over orange wall"
-            },
-            {
-              name: "Olivia Graham",
-              role: "Kids & Texture Barber",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-portrait-candid-laughing-woman-beach_285396-6718.jpg",
-              imageAlt: "smiling woman portrait"
-            },
-            {
-              name: "Andre Fletcher",
-              role: "Precision Barber",
-              imageSrc: "https://img.b2bpic.net/free-photo/stylish-bearded-male-with-tattooed-arms-dressed-shirt-posing-grey-background_613910-15701.jpg",
-              imageAlt: "Stylish bearded male with tattooed arms, dressed in a shirt posing over grey background."
-            },
-            {
-              name: "Leah Brooks",
-              role: "Stylist & Colour Expert",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-beautiful-female-hairdresser-apron-holding-hair-cutting-machine-going-cut-her-hair-light_141793-58824.jpg",
-              imageAlt: "Young beautiful female hairdresser in apron holding hair cutting machine going to cut her hair  over light"
-            }
-          ]}
         />
       </div>
 
@@ -145,8 +99,8 @@ export default function HomePage() {
               role: "Harris Park Client"
             }
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/male-hairdresser-combing-hair-senior-client_23-2148181882.jpg"
-          imageAlt="Male hairdresser combing hair of senior client"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238484-enqpiqa2.jpg"
+          imageAlt="Downtown Hair Studio barber with client"
         />
       </div>
 

@@ -43,7 +43,7 @@ const HeroArchPoster = ({
   labelLeft = "A place",
   labelRight = "to return to",
   marquee = ["By day", "By night"],
-  imageSrc = "https://images.pexels.com/photos/35495060/pexels-photo-35495060.jpeg?auto=compress&cs=tinysrgb&w=1920",
+  imageSrc = "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972123290-z6hllp83.jpg",
   imageAlt = "",
   cta = { text: "Book a stay", href: "#contact" },
   intro = true,
