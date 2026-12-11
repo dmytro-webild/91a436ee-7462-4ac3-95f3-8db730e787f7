@@ -21,7 +21,7 @@ export default function HomePage() {
             "Walk-Ins Welcome",
             "Custom Cuts"
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/top-view-male-self-care-items_23-2150347088.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/top-view-male-self-care-items_23-2150347088.jpg?_wi=1"
           imageAlt="razor and grooming products"
           cta={{
             text: "Visit Us",
@@ -48,7 +48,7 @@ export default function HomePage() {
             {
               title: "Easy Tap Payments",
               description: "Debit, credit, and contact-free mobile tap payments accepted.",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-male-self-care-items_23-2150347088.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-male-self-care-items_23-2150347088.jpg?_wi=2",
               imageAlt: "razor and grooming products"
             },
             {
