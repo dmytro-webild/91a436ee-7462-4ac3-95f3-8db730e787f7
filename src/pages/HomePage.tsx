@@ -21,7 +21,7 @@ export default function HomePage() {
             "Walk-Ins Welcome",
             "Custom Cuts"
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/top-view-male-self-care-items_23-2150347088.jpg?_wi=1"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972123290-z6hllp83.jpg"
           imageAlt="razor and grooming products"
           cta={{
             text: "Visit Us",
@@ -60,7 +60,7 @@ export default function HomePage() {
             {
               title: "Open Until 8pm",
               description: "Walk-ins are welcome daily with flexible evening availability.",
-              imageSrc: "https://img.b2bpic.net/free-photo/hairdresser-communicating-with-aged-client-studio_23-2148181856.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972143865-7wwqyrmu.jpg",
               imageAlt: "barber styling client hair"
             }
           ]}
