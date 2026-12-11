@@ -37,10 +37,6 @@ export default function Layout() {
                 {
                   text: "Studio Convenience",
                   href: "#services"
-                },
-                {
-                  text: "Meet the Team",
-                  href: "#team-framed-portraits"
                 }
               ]
             },
