@@ -35,6 +35,14 @@ export default function Layout() {
                   href: "#statement"
                 },
                 {
+                  text: "Meet the Crew",
+                  href: "#crew"
+                },
+                {
+                  text: "Studio Gallery",
+                  href: "#gallery"
+                },
+                {
                   text: "Studio Convenience",
                   href: "#services"
                 }

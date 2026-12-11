@@ -1,6 +1,8 @@
 import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import ServicesNightList from "@/components/sections/features/ServicesNightList";
 import StatementPlusConcept from "@/components/sections/statement/StatementPlusConcept";
+import CrewImageBlock from "@/components/sections/team/CrewImageBlock";
+import ShopPhotoGallery from "@/components/sections/gallery/ShopPhotoGallery";
 import TestimonialPhotoQuote from "@/components/sections/testimonial/TestimonialPhotoQuote";
 import FaqPlusAccordion from "@/components/sections/faq/FaqPlusAccordion";
 import ContactPlumForm from "@/components/sections/contact/ContactPlumForm";
@@ -80,6 +82,24 @@ export default function HomePage() {
         />
       </div>
 
+      <div id="crew" data-webild-section="CrewImageBlock" data-webild-section-id="CrewImageBlock-1" data-section="crew">
+        <CrewImageBlock
+          label="MEET THE CREW"
+          title="Four skilled barbers. One standard."
+          subtitle="With years of experience and sharp attention to detail, our team delivers consistent quality haircuts, smooth fades, and precision beard trims daily."
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796983981153-aupt2z9h.jpg"
+          imageAlt="Downtown Hair Studio crew of four barbers in maroon shirts"
+        />
+      </div>
+
+      <div id="gallery" data-webild-section="ShopPhotoGallery" data-webild-section-id="ShopPhotoGallery-1" data-section="gallery">
+        <ShopPhotoGallery
+          label="STUDIO GALLERY"
+          title="Inside Downtown Hair Studio"
+          description="Explore our modern Mays Hill barbershop, custom hexagon lighting, and the crew dedicated to your style."
+        />
+      </div>
+
       <div id="testimonial" data-webild-section="TestimonialPhotoQuote" data-webild-section-id="TestimonialPhotoQuote-1" data-section="testimonial" data-scene>
         <TestimonialPhotoQuote
           items={[
@@ -99,8 +119,8 @@ export default function HomePage() {
               role: "Harris Park Client"
             }
           ]}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238484-enqpiqa2.jpg?_wi=2"
-          imageAlt="Downtown Hair Studio barber with client"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796983981151-l6wr96ih.jpg"
+          imageAlt="Downtown Hair Studio storefront lit up at night with hexagon ceiling lights visible"
         />
       </div>
 
