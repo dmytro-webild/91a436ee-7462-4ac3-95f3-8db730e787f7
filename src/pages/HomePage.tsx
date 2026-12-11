@@ -35,7 +35,7 @@ export default function HomePage() {
             {
               title: "Top Rated Barber",
               description: "Backed by 172 glowing Google reviews with a 4.9 star rating.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238484-enqpiqa2.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238484-enqpiqa2.jpg?_wi=1",
               imageAlt: "Downtown Hair Studio barber styling client's hair"
             },
             {
@@ -59,11 +59,11 @@ export default function HomePage() {
             {
               title: "Open Until 8pm",
               description: "Walk-ins are welcome daily with flexible evening availability.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238483-dq71xrvs.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238483-dq71xrvs.jpg?_wi=1",
               imageAlt: "Downtown Hair Studio interior"
             }
           ]}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238483-dq71xrvs.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238483-dq71xrvs.jpg?_wi=2"
           imageAlt="Downtown Hair Studio interior with hexagonal lights and barber chairs"
           cta={{
             text: "View Menu",
@@ -99,7 +99,7 @@ export default function HomePage() {
               role: "Harris Park Client"
             }
           ]}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238484-enqpiqa2.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796972238484-enqpiqa2.jpg?_wi=2"
           imageAlt="Downtown Hair Studio barber with client"
         />
       </div>
