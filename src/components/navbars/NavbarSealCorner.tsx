@@ -54,12 +54,11 @@ const NavbarSealCorner = ({
               </textPath>
             </text>
           </svg>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1} className="absolute left-1/2 top-1/2 size-[1.25rem] -translate-x-1/2 -translate-y-1/2">
-            {[0, 45, 90, 135].map((deg) => (
-              <path key={deg} d="M12 1 V23" transform={`rotate(${deg} 12 12)`} />
-            ))}
-            <circle cx="12" cy="12" r="3.2" />
-          </svg>
+          <img
+            src="https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796992355966-fn9q94b0.png"
+            alt="Downtown Hair Studio logo"
+            className="absolute left-1/2 top-1/2 size-[1.5rem] -translate-x-1/2 -translate-y-1/2 object-contain pointer-events-none"
+          />
         </a>
 
         <div className="pointer-events-auto absolute right-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] flex h-[4.5rem] items-center gap-[0.75rem]">
