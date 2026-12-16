@@ -15,7 +15,7 @@ export default function HomePage() {
           title="Downtown Hair"
           script="Barber"
           labelLeft="Mays Hill, NSW"
-          labelRight="Open daily until 8pm"
+          labelRight="Open daily 8pm"
           marquee={[
             "Precision Fades",
             "Beard Grooming",
